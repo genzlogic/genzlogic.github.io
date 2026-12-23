@@ -209,38 +209,54 @@
       name: "Numblix",
       aliases: ["number puzzle", "sliding puzzle", "15 puzzle"],
       category: "Games",
-      status: "In Development",
+      status: "Available",
       platforms: ["iOS"],
       tagline: "Slide. Plan. Solve.",
-      summary: "An offline, single-player sliding-number puzzle about thoughtful moves and satisfying solves.",
-      description: "Numblix is a sliding-number puzzle you can play offline. Plan your moves, slide the tiles into order and work up through larger boards.",
+      summary: "A relaxing, offline sliding number puzzle with 3×3, 4×4 and 5×5 boards, a journey mode and daily challenges.",
+      description: "Numblix is a sliding number puzzle where every move matters. Slide the tiles into the empty space, plan ahead and put the board in order. Start with simple 3×3 puzzles and work up to larger boards.",
       features: [
-        { title: "Offline play", text: "A single-player puzzle that works without a connection." },
-        { title: "Multiple board sizes", text: "Start small and work up to bigger grids." },
-        { title: "More to come", text: "Themes, daily challenges and achievements are planned." }
+        { title: "Three board sizes", text: "Play 3×3, 4×4 and 5×5 sliding number puzzles." },
+        { title: "Journey mode", text: "Progress through levels that get more challenging as you go." },
+        { title: "Daily challenges", text: "A fresh puzzle challenge every day." },
+        { title: "Themes", text: "Forest, Ocean, Candy, Space, Classic Wood and Ice." },
+        { title: "Achievements and progress", text: "Earn XP, unlock achievements and follow your streaks and best results." },
+        { title: "Fully offline", text: "No internet connection needed." }
+      ],
+      officialSite: "",
+      privacyUrl: "https://erashu.github.io/numblix-privacy/",
+      supportEmail: "",
+      store: {
+        appStore: "https://apps.apple.com/us/app/numblix/id6804779153",
+        googlePlay: ""
+      },
+      verified: "Status, features and privacy link from the App Store listing, bundle com.mobileappbucket.Numblix (Dec 2026)."
+    },
+    {
+      id: "merge-realms",
+      name: "MergeRealms",
+      aliases: ["Merge Realms", "MergeRealms: Lost Garden", "Lost Garden", "merge game", "number puzzle"],
+      category: "Games",
+      status: "Available",
+      platforms: ["iOS"],
+      tagline: "Solve puzzles. Restore the garden.",
+      summary: "A number puzzle adventure where every level you complete helps bring a forgotten garden back to life.",
+      description: "MergeRealms: Lost Garden is a puzzle adventure with a world that changes as you play. Plan your moves, complete each level's objective and watch the garden transform, from the Forgotten Path to the Golden Garden.",
+      features: [
+        { title: "Restore the garden", text: "Each completed level brings back more of the garden." },
+        { title: "Puzzles with purpose", text: "Every Journey level has an objective, so think ahead and manage your moves." },
+        { title: "Five areas", text: "Forgotten Path, Mossy Grove, Crystal Pond, Bloom Valley and Golden Garden." },
+        { title: "Daily puzzles", text: "Extra puzzles and daily challenges with rewards and streaks." },
+        { title: "Classic mode", text: "Traditional number puzzles on different board sizes." },
+        { title: "Leaderboards", text: "Game Center leaderboards for 3×3, 4×4 and 5×5 Classic boards." }
       ],
       officialSite: "",
       privacyUrl: "",
       supportEmail: "",
-      store: { appStore: "", googlePlay: "" },
-      verified: "Status and features carried over from the previous catalog in this repo. No public page or store listing yet. CONFIRM STATUS."
-    },
-    {
-      id: "merge-realms",
-      name: "Merge Realms",
-      aliases: ["MergeRealms", "merge game"],
-      category: "Games",
-      status: "In Development",
-      platforms: [],
-      tagline: "A new game from GenzLogic.",
-      summary: "A game currently in development. Details will be shared closer to launch.",
-      description: "Merge Realms is a GenzLogic game that is still being built. Platforms, features and a release date will be announced here when they are ready.",
-      features: [],
-      officialSite: "",
-      privacyUrl: "",
-      supportEmail: "",
-      store: { appStore: "", googlePlay: "" },
-      verified: "Only the app icon was supplied. CONFIRM STATUS, platforms and description."
+      store: {
+        appStore: "https://apps.apple.com/us/app/mergerealms-lost-garden/id6804588971",
+        googlePlay: ""
+      },
+      verified: "Status and features from the App Store listing 'MergeRealms: Lost Garden', bundle com.mobileappbucket.mergerealms (Dec 2026). Not the same app as 'Merge Realms: Match & Merge' by another developer. Privacy policy URL not found."
     }
   ];
 
