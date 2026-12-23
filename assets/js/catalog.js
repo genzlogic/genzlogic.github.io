@@ -134,6 +134,112 @@
       verified: "Status, App Store link and support email from genzlogic.github.io/BillAlarm (Oct 2026)."
     },
     {
+      id: "heypdf",
+      name: "HeyPDF",
+      aliases: ["Hey PDF", "PDF editor", "PDF scanner", "merge PDF", "compress PDF", "sign PDF"],
+      category: "Utilities",
+      status: "Available",
+      platforms: ["iOS"],
+      tagline: "Every PDF tool, right on your iPhone.",
+      summary: "Merge, split, compress, edit, sign, scan and convert PDFs, with most tools working offline on your iPhone.",
+      description: "HeyPDF brings 30 PDF tools together in one app. 25 of them run entirely on your iPhone, so those files are never uploaded. The online conversions always ask first, and your originals are never changed.",
+      features: [
+        { title: "Organize", text: "Merge, split, reorder, rotate, extract and remove pages." },
+        { title: "Scan and OCR", text: "Turn paper into clean PDFs and make scans searchable." },
+        { title: "Edit and sign", text: "Change text, add highlights, page numbers and watermarks, and sign anywhere on the page." },
+        { title: "Convert", text: "Turn images and Office files into PDFs, or PDFs into Word, PowerPoint, Excel and JPG." },
+        { title: "Protect", text: "Add a password, redact sensitive details or compare two versions." },
+        { title: "Private by design", text: "No ads, no trackers and no watermark. Uploaded files are deleted within 1 hour." }
+      ],
+      officialSite: "https://genzlogic.github.io/heypdf/",
+      privacyUrl: "https://genzlogic.github.io/heypdf/privacy.html",
+      supportEmail: "heypdf.app@gmail.com",
+      store: {
+        appStore: "https://apps.apple.com/us/app/heypdf-pdf-editor-scanner/id6837716832",
+        googlePlay: ""
+      },
+      verified: "Status and features from the App Store listing and product site, bundle com.mobileappbucket.heypdf (Dec 2026)."
+    },
+    {
+      id: "voice-recorder",
+      name: "Voice Recorder",
+      aliases: ["Voice Recorder: Free Audio App", "Private Memo", "audio recorder", "voice memo", "audio memo", "lecture", "dictaphone"],
+      category: "Utilities",
+      status: "Available",
+      platforms: ["iOS"],
+      tagline: "Record anything. Keep it private.",
+      summary: "A simple, offline voice recorder for lectures, meetings, interviews and ideas. No account, no ads and no tracking.",
+      description: "Voice Recorder captures lectures, meetings, interviews and ideas in one tap. Recordings stay on your phone unless you choose to share them, and there's nothing to sign up for.",
+      features: [
+        { title: "One-tap recording", text: "Tap record and the timer starts as soon as audio is captured." },
+        { title: "Records while locked", text: "Lock your phone and recording continues until you tap Stop." },
+        { title: "Organized library", text: "Rename, tag, find and play back your recordings, or share a copy." },
+        { title: "Recovers recordings", text: "If the app closes mid-recording, it offers to recover the unfinished file." },
+        { title: "Private and offline", text: "No account, no ads and no tracking." }
+      ],
+      officialSite: "https://genzlogic.github.io/AudioRecording/",
+      privacyUrl: "https://genzlogic.github.io/AudioRecording/privacy.html",
+      supportEmail: "mobileappbucket@gmail.com",
+      store: {
+        appStore: "https://apps.apple.com/us/app/voice-recorder-free-audio-app/id6842614111",
+        googlePlay: ""
+      },
+      verified: "Status and features from the App Store listing and product site, bundle com.mobileappbucket.voicerecorder (Dec 2026)."
+    },
+    {
+      id: "gps-speedometer",
+      name: "GPS SpeedoMeter",
+      aliases: ["GPS Speedometer", "HUD Track", "speed tracker", "trip logger", "heads-up display", "km/h", "mph"],
+      category: "Utilities",
+      status: "Available",
+      platforms: ["iOS"],
+      tagline: "Know your speed. Every trip.",
+      summary: "Live GPS speed, a mirrored heads-up display and a saved route for every drive, ride and walk.",
+      description: "GPS SpeedoMeter shows your live speed, mirrors it onto your windshield as a heads-up display and records the route of each trip. Trips are stored on your device, with no account needed.",
+      features: [
+        { title: "Live speed", text: "Current, average and top speed in a large, clear display." },
+        { title: "Mirrored HUD", text: "Flip the display so your speed reflects the right way round on the windshield." },
+        { title: "Speed warning", text: "Set your own limit and get an alert when you go over it." },
+        { title: "Trip recording", text: "Record speed, distance and route, even with the screen locked." },
+        { title: "History and replay", text: "Browse past trips and replay any route on a map." },
+        { title: "On-device", text: "No account, no ads and no tracking. Trips stay on your phone." }
+      ],
+      officialSite: "https://genzlogic.github.io/GPSSpeedoMeter/",
+      privacyUrl: "https://genzlogic.github.io/GPSSpeedoMeter/privacy.html",
+      supportEmail: "mobileappbucket@gmail.com",
+      store: {
+        appStore: "https://apps.apple.com/us/app/gps-speedometer-hud-track/id6843665163",
+        googlePlay: ""
+      },
+      verified: "Status and features from the App Store listing and product site, bundle com.mobileappbucket.speedometer (Dec 2026). The product site has a Google Play link, but that listing returned 404."
+    },
+    {
+      id: "ticket-wallet",
+      name: "Ticket Wallet",
+      aliases: ["Ticket Wallet App", "travel", "flight", "train", "bus", "PNR", "boarding pass", "itinerary"],
+      category: "Utilities",
+      status: "Available",
+      platforms: ["iOS"],
+      tagline: "Never miss a departure.",
+      summary: "Keep flight, train and bus tickets in one place, with a live countdown to your next journey.",
+      description: "Ticket Wallet keeps your flight, train and bus tickets together, so you're not digging through screenshots, emails and PDFs at the station or the gate.",
+      features: [
+        { title: "Next departure first", text: "A live countdown, with PNR, seat and class on the ticket card." },
+        { title: "Scan and show", text: "Add tickets from a barcode or QR code, then open the code full-screen at maximum brightness." },
+        { title: "Multi-city trips", text: "Combine flights, trains and buses, with layover times and connection warnings." },
+        { title: "Reminders", text: "Departure reminders for each trip." },
+        { title: "Search and share", text: "Find any ticket and share the details with your travel companions." }
+      ],
+      officialSite: "",
+      privacyUrl: "",
+      supportEmail: "",
+      store: {
+        appStore: "https://apps.apple.com/us/app/ticket-wallet-app/id6832074833",
+        googlePlay: ""
+      },
+      verified: "Status and features from the App Store listing, bundle com.mobileappbucket.Ticket-Wallet (Dec 2026). The listing's privacy link opens the GenzCalc policy, so privacyUrl is left empty."
+    },
+    {
       id: "genzcalc",
       name: "GenzCalc",
       aliases: ["calculator", "EMI", "SIP", "BMI", "unit converter"],
