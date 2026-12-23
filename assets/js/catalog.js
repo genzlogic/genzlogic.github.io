@@ -181,6 +181,30 @@
       verified: "Features from the FocusLock build stages. App Store ID 6823885039 (bundle com.mobileappbucket.FocusLock) not live yet: when it is, set store.appStore to https://apps.apple.com/app/id6823885039 and status to Available."
     },
     {
+      id: "lumi",
+      name: "Lumi",
+      aliases: ["Lumi: Sun Moon Logic Puzzle", "sun moon puzzle", "logic puzzle", "binary puzzle", "binairo", "takuzu", "brain teaser"],
+      category: "Games",
+      status: "Coming Soon",
+      platforms: ["iOS", "Android"],
+      tagline: "Sun, moon and pure logic.",
+      summary: "A calm, offline logic puzzle with two symbols and three simple rules. No guessing, no ads and no account.",
+      description: "Lumi is a calm logic puzzle you never have to guess. Fill the grid so every row and column holds the same number of each symbol, never place three in a row, and follow the = and × signs. Every puzzle has exactly one answer, and logic always gets you there.",
+      features: [
+        { title: "Hints that teach", text: "Each hint shows the next move and the rule that proves it, so you get better at solving." },
+        { title: "2,150 puzzles", text: "4×4, 6×6 and 8×8 boards from easy to hard, then an endless mode." },
+        { title: "Daily puzzle", text: "A new puzzle every day, with streaks and a calendar of past days." },
+        { title: "Learn path", text: "Five short lessons on real solving techniques, each with practice puzzles." },
+        { title: "Your style", text: "Five symbol sets, from Ember and Frost to Sun and Moon, plus light and dark themes and a Zen mode that hides the timer." },
+        { title: "Private and offline", text: "Every puzzle works offline. No ads, no account and no tracking." }
+      ],
+      officialSite: "https://genzlogic.github.io/lumigame/",
+      privacyUrl: "https://genzlogic.github.io/lumigame/privacy.html",
+      supportEmail: "mobileappbucket@gmail.com",
+      store: { appStore: "", googlePlay: "" },
+      verified: "'Coming soon to iPhone, iPad and Android' per genzlogic.github.io/lumigame; features from the Lumi store listing doc (Dec 2026). App Store ID 6851304584 and Play package com.mobileappbucket.lumi not live yet: when they are, set store.appStore to https://apps.apple.com/app/id6851304584, store.googlePlay to https://play.google.com/store/apps/details?id=com.mobileappbucket.lumi, and status to Available."
+    },
+    {
       id: "numblix",
       name: "Numblix",
       aliases: ["number puzzle", "sliding puzzle", "15 puzzle"],

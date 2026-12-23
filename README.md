@@ -20,7 +20,7 @@ tools/templates/           Home, app landing page, 404 and shared header (_heade
 sitemap.xml, robots.txt, site.webmanifest, .nojekyll, app-ads.txt
 ```
 
-The per-app product sites (`/myPgRent/`, `/Scanora/`, `/BDayBell/`, `/BillAlarm/`, `/genzcalc/`) live in their **own** repositories and are not touched by this repo. This site's app pages live under `/apps/` so the paths never collide. Each one links out to the official site.
+The per-app product sites (`/myPgRent/`, `/Scanora/`, `/BDayBell/`, `/BillAlarm/`, `/genzcalc/`, `/lumigame/`) live in their **own** repositories and are not touched by this repo. This site's app pages live under `/apps/` so the paths never collide. Each one links out to the official site.
 
 ## Deploy
 
