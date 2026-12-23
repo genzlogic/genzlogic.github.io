@@ -107,8 +107,12 @@ const STAGE_TEXT = {
   "Coming Soon": "Nearly ready. Store links arrive at launch.",
   "Available": "Live and ready to download."
 };
-const roadmap = [...statuses].reverse().map((s) => {
+const ROADMAP_LIMIT = 5; // longer stages show this many apps plus a link to the filtered grid
+const roadmap = [...statuses].reverse().filter((s) => apps.some((a) => a.status === s)).map((s) => {
   const list = sorted.filter((a) => a.status === s);
+  const more = list.length > ROADMAP_LIMIT
+    ? `
+            <a class="roadmap__more" href="?status=${encodeURIComponent(s)}#apps">View all ${list.length} ${esc(s.toLowerCase())} apps</a>` : "";
   return `
           <li class="roadmap__stage roadmap__stage--${slug(s)}">
             <div class="roadmap__head">
@@ -116,9 +120,9 @@ const roadmap = [...statuses].reverse().map((s) => {
               <span class="roadmap__count">${list.length} ${list.length === 1 ? "app" : "apps"}</span>
             </div>
             <p>${esc(STAGE_TEXT[s] || "")}</p>
-            <ul class="roadmap__apps">${list.map((a) => `
-              <li><a href="apps/${a.id}/">${icon(a, 40, "", "roadmap__icon")}<span><strong>${esc(a.name)}</strong><span>${esc(a.platforms.length ? platformText(a) : a.category)}</span></span></a></li>`).join("") || `<li class="roadmap__empty">Nothing here right now.</li>`}
-            </ul>
+            <ul class="roadmap__apps">${list.slice(0, ROADMAP_LIMIT).map((a) => `
+              <li><a href="apps/${a.id}/">${icon(a, 40, "", "roadmap__icon")}<span><strong>${esc(a.name)}</strong><span>${esc(a.platforms.length ? platformText(a) : a.category)}</span></span></a></li>`).join("")}
+            </ul>${more}
           </li>`;
 }).join("");
 

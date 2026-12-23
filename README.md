@@ -56,7 +56,7 @@ The per-app product sites (`/myPgRent/`, `/Scanora/`, `/BDayBell/`, `/BillAlarm/
    ```bash
    node tools/build.mjs
    ```
-   It checks the catalog (status, category, https URLs, missing icons) and rewrites `index.html`, every `apps/<id>/index.html`, `404.html` and `sitemap.xml`. The home page spotlight shows every app with status `Available`, and the roadmap groups all apps by status, so both update automatically. It removes pages for apps you deleted from the catalog.
+   It checks the catalog (status, category, https URLs, missing icons) and rewrites `index.html`, every `apps/<id>/index.html`, `404.html` and `sitemap.xml`. The home page spotlight shows every app with status `Available`, and the roadmap groups apps by status (up to 5 per stage, with a link to the rest; empty stages are hidden), so both update automatically. It removes pages for apps you deleted from the catalog.
 4. Commit and push the changed files.
 
 For example, when GenzCalc launches, set `status: "Available"`, paste the App Store URL into `store.appStore`, run the build and push.
