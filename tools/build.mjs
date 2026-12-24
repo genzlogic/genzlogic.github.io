@@ -76,14 +76,16 @@ const storeButtons = (a, cls = "") => {
 const headerTpl = read("tools/templates/_header.html");
 const header = (root) => fill(headerTpl, { ROOT: root, BRAND_HREF: root || "./" });
 
-/* ---------- spotlight: released apps as tabs ---------- */
+/* ---------- spotlight: a few released apps as tabs ---------- */
+const SPOTLIGHT_LIMIT = 6; // "featured: true" apps come first, then catalog order
 const released = sorted.filter((a) => a.status === "Available");
+const spotlit = [...released].sort((a, b) => !!b.featured - !!a.featured).slice(0, SPOTLIGHT_LIMIT);
 const check = `<svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const spotlight = released.length ? `<div class="spotlight" data-spotlight>
-          <ul class="spotlight__tabs">${released.map((a, i) => `
+          <ul class="spotlight__tabs">${spotlit.map((a, i) => `
             <li><a class="spotlight__tab" id="spot-tab-${a.id}" href="#spot-${a.id}"${i === 0 ? ' aria-current="true"' : ""}>${icon(a, 48, "", "spotlight__tab-icon")}<span><strong>${esc(a.name)}</strong><span>${esc(a.category)}</span></span></a></li>`).join("")}
           </ul>
-          <div class="spotlight__panels">${released.map((a) => `
+          <div class="spotlight__panels">${spotlit.map((a) => `
             <article class="spotlight__panel" id="spot-${a.id}" aria-labelledby="spot-title-${a.id}">
               <div class="spotlight__top">
                 ${icon(a, 112, "", "spotlight__icon")}
@@ -98,7 +100,8 @@ const spotlight = released.length ? `<div class="spotlight" data-spotlight>
               <div class="actions">${storeButtons(a)}<a class="btn btn--ghost" href="apps/${a.id}/">${esc(a.name)} details</a></div>
               <p class="spotlight__platforms">${esc(platformText(a))}</p>
             </article>`).join("")}
-          </div>
+          </div>${released.length > spotlit.length ? `
+          <a class="btn btn--ghost spotlight__more" href="?status=Available#apps">View all ${released.length} available apps</a>` : ""}
         </div>` : "";
 
 /* ---------- roadmap: apps grouped by status, in order of progress ---------- */

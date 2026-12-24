@@ -12,6 +12,8 @@
  *  - Only add a store URL, email or privacy link that you have verified.
  *    Leave a field as "" (or omit it) when it is not known; the site hides
  *    anything that is empty instead of showing a placeholder.
+ *  - featured: true puts an Available app in the home page "Out now" section,
+ *    which shows up to 6 apps. Free places are filled in catalog order.
  *  - Icons live in assets/img/apps/<id>-512.webp, <id>-192.webp, <id>-192.png
  *    and the social preview in assets/img/apps/<id>-og.jpg (1200x630).
  *  - "verified" notes where each fact came from so it can be re-checked.
@@ -31,6 +33,7 @@
   var apps = [
     {
       id: "mypgrent",
+      featured: true,
       name: "MyPGRent",
       aliases: ["My PG Rent", "PG management", "rent"],
       category: "Business",
@@ -83,6 +86,7 @@
     },
     {
       id: "bdaybell",
+      featured: true,
       name: "BdayBell",
       aliases: ["Birthday Reminder", "birthdays", "anniversaries", "wishes"],
       category: "Lifestyle",
@@ -109,6 +113,7 @@
     },
     {
       id: "bill-alarm",
+      featured: true,
       name: "Bill Alarm",
       aliases: ["BillAlarm", "bill reminder", "due date", "credit card"],
       category: "Finance",
@@ -135,6 +140,7 @@
     },
     {
       id: "heypdf",
+      featured: true,
       name: "HeyPDF",
       aliases: ["Hey PDF", "PDF editor", "PDF scanner", "merge PDF", "compress PDF", "sign PDF"],
       category: "Utilities",
@@ -188,6 +194,7 @@
     },
     {
       id: "gps-speedometer",
+      featured: true,
       name: "GPS SpeedoMeter",
       aliases: ["GPS Speedometer", "HUD Track", "speed tracker", "trip logger", "heads-up display", "km/h", "mph"],
       category: "Utilities",
@@ -339,6 +346,7 @@
     },
     {
       id: "merge-realms",
+      featured: true,
       name: "MergeRealms",
       aliases: ["Merge Realms", "MergeRealms: Lost Garden", "Lost Garden", "merge game", "number puzzle"],
       category: "Games",
