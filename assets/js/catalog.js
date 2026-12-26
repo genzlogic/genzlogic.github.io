@@ -336,7 +336,7 @@
         { title: "Private, in two languages", text: "No account and no ads. Available in English and Hindi." }
       ],
       officialSite: "",
-      privacyUrl: "https://genzlogic.github.io/privacy/gps-alarm/",
+      privacyUrl: "https://genzlogic.github.io/apps/gps-alarm/privacy/",
       supportEmail: "mobileappbucket@gmail.com",
       store: { appStore: "", googlePlay: "" },
       verified: "Features from store/listing.json and the policy from privacy_text.dart in the GPSAlarm project (Dec 2026). Bundle com.mobileappbucket.gpsalarm not live yet: add the store links and set status to Available at launch."
