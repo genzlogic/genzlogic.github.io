@@ -318,6 +318,30 @@
       verified: "'Coming soon to iPhone, iPad and Android' per genzlogic.github.io/lumigame; features from the Lumi store listing doc (Dec 2026). App Store ID 6851304584 and Play package com.mobileappbucket.lumi not live yet: when they are, set store.appStore to https://apps.apple.com/app/id6851304584, store.googlePlay to https://play.google.com/store/apps/details?id=com.mobileappbucket.lumi, and status to Available."
     },
     {
+      id: "gps-alarm",
+      name: "GPS Alarm",
+      aliases: ["GPS Alarm: Station Wake-Up", "location alarm", "station alarm", "train", "bus", "metro", "commute", "place reminder", "geofence", "tasks"],
+      category: "Utilities",
+      status: "Coming Soon",
+      platforms: ["iOS", "Android"],
+      tagline: "Wake up before your stop.",
+      summary: "A location alarm that rings before you reach your stop, and reminds you of tasks when you arrive at a place.",
+      description: "Sleep on the train or bus, and GPS Alarm rings before you reach your stop. You can also save places such as your grocery store or office, and get a reminder of what to do when you arrive or leave.",
+      features: [
+        { title: "Trip alarm", text: "Choose your stop and how early to ring, from 100 m to 20 km before." },
+        { title: "Live distance", text: "See the distance and time left while you travel." },
+        { title: "Tasks at a place", text: "Get a reminder when you arrive, when you leave or both, until the task is done." },
+        { title: "Tasks at a time", text: "Add a date and time, and repeat every day, week, month or year." },
+        { title: "Alarm check", text: "Shows what could stop an alarm on your phone, and helps you fix it." },
+        { title: "Private, in two languages", text: "No account and no ads. Available in English and Hindi." }
+      ],
+      officialSite: "",
+      privacyUrl: "https://genzlogic.github.io/privacy/gps-alarm/",
+      supportEmail: "mobileappbucket@gmail.com",
+      store: { appStore: "", googlePlay: "" },
+      verified: "Features from store/listing.json and the policy from privacy_text.dart in the GPSAlarm project (Dec 2026). Bundle com.mobileappbucket.gpsalarm not live yet: add the store links and set status to Available at launch."
+    },
+    {
       id: "numblix",
       name: "Numblix",
       aliases: ["number puzzle", "sliding puzzle", "15 puzzle"],
