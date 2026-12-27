@@ -342,6 +342,31 @@
       verified: "Features from store/listing.json and the policy from privacy_text.dart in the GPSAlarm project (Dec 2026). Bundle com.mobileappbucket.gpsalarm not live yet: add the store links and set status to Available at launch."
     },
     {
+      id: "block-puzzle",
+      name: "Block Puzzle",
+      aliases: ["Block Puzzle: Flower Garden", "flower garden", "blocks", "brain game", "logic game", "offline"],
+      category: "Games",
+      status: "Coming Soon",
+      platforms: ["iOS", "Android"],
+      tagline: "Clear lines, grow a garden.",
+      summary: "A relaxing block puzzle where seeds bloom into flowers, with 550 levels, a daily puzzle and a classic mode.",
+      description: "Drag the pieces onto the board and fill a row or column to clear it. Seeds bloom into flowers as you play, and there's no timer, so you can take your time.",
+      features: [
+        { title: "550 levels", text: "A new garden every ten levels, with ice to break, chests to open and snails to catch." },
+        { title: "Special blocks", text: "Earn bombs, rockets and rainbow flowers, then set them off together." },
+        { title: "Daily puzzle", text: "Solve a new puzzle every day and build your streak." },
+        { title: "Classic mode", text: "Play without levels and beat your own best score. Your game is saved." },
+        { title: "Trophies", text: "Win 18 trophies in bronze, silver and gold." },
+        { title: "Play offline", text: "Free to play, with optional video ads for rewards such as continuing a lost game." }
+      ],
+      officialSite: "",
+      privacyUrl: "https://genzlogic.github.io/apps/block-puzzle/privacy/",
+      termsUrl: "https://genzlogic.github.io/apps/block-puzzle/terms/",
+      supportEmail: "mobileappbucket@gmail.com",
+      store: { appStore: "", googlePlay: "" },
+      verified: "Features from appstore/listing.md, policy and terms from site/blockpuzzle in the Block Puzzle project (Dec 2026). App Store ID 6852829414 (bundle com.mobileappbucket.blockPuzzle) not live yet: when it is, set store.appStore to https://apps.apple.com/app/id6852829414 and status to Available."
+    },
+    {
       id: "numblix",
       name: "Numblix",
       aliases: ["number puzzle", "sliding puzzle", "15 puzzle"],
