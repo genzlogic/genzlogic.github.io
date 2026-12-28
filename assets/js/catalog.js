@@ -237,13 +237,14 @@
         { title: "Search and share", text: "Find any ticket and share the details with your travel companions." }
       ],
       officialSite: "",
-      privacyUrl: "",
+      privacyUrl: "https://genzlogic.github.io/apps/ticket-wallet/privacy/",
+      termsUrl: "https://genzlogic.github.io/apps/ticket-wallet/terms/",
       supportEmail: "",
       store: {
         appStore: "https://apps.apple.com/us/app/ticket-wallet-app/id6832074833",
         googlePlay: ""
       },
-      verified: "Status and features from the App Store listing, bundle com.mobileappbucket.Ticket-Wallet (Dec 2026). The listing's privacy link opens the GenzCalc policy, so privacyUrl is left empty."
+      verified: "Status and features from the App Store listing, bundle com.mobileappbucket.Ticket-Wallet (Dec 2026). Policy and terms written from the app's source code (Dec 2026)."
     },
     {
       id: "genzcalc",
