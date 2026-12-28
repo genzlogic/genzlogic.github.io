@@ -335,11 +335,13 @@
         { title: "Alarm check", text: "Shows what could stop an alarm on your phone, and helps you fix it." },
         { title: "Private, in two languages", text: "No account and no ads. Available in English and Hindi." }
       ],
-      officialSite: "",
-      privacyUrl: "https://genzlogic.github.io/apps/gps-alarm/privacy/",
+      officialSite: "https://genzlogic.github.io/gpsAlarmWebsite/",
+      privacyUrl: "https://genzlogic.github.io/gpsAlarmWebsite/privacy.html",
+      termsUrl: "https://genzlogic.github.io/gpsAlarmWebsite/terms.html",
+      contactUrl: "https://genzlogic.github.io/gpsAlarmWebsite/contact.html",
       supportEmail: "mobileappbucket@gmail.com",
       store: { appStore: "", googlePlay: "" },
-      verified: "Features from store/listing.json and the policy from privacy_text.dart in the GPSAlarm project (Dec 2026). Bundle com.mobileappbucket.gpsalarm not live yet: add the store links and set status to Available at launch."
+      verified: "Features from store/listing.json and links from the official website (Dec 2026). Bundle com.mobileappbucket.gpsalarm not live yet: add the store links and set status to Available at launch."
     },
     {
       id: "block-puzzle",

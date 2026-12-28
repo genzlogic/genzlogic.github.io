@@ -50,7 +50,7 @@ The per-app product sites (`/myPgRent/`, `/Scanora/`, `/BDayBell/`, `/BillAlarm/
    - `status`: one of `Available`, `Coming Soon`, `In Development`
    - `platforms`: `["iOS"]`, `["Android"]`, both, or `[]` if not announced
    - `features`: list of `{ title, text }` (leave empty to hide the section)
-   - `officialSite`, `privacyUrl`, `termsUrl`, `supportEmail`, `store.appStore`, `store.googlePlay`. Leave a field `""` if it's unknown and the site hides it.
+   - `officialSite`, `privacyUrl`, `termsUrl`, `contactUrl`, `supportEmail`, `store.appStore`, `store.googlePlay`. Leave a field `""` if it's unknown and the site hides it.
 2. Add icons to `assets/img/apps/`: `<id>-512.webp`, `<id>-192.webp`, `<id>-192.png` (square, corners rounded to about 22.5%) and `<id>-og.jpg` (1200×630). The square source should be at least 1024×1024 px.
 3. Run the generator (needs Node 18 or newer):
    ```bash

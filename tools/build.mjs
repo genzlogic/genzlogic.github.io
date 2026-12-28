@@ -34,7 +34,7 @@ for (const a of apps) {
   ids.add(a.id);
   if (!statuses.includes(a.status)) throw new Error(`${a.id}: status must be one of ${statuses.join(", ")}`);
   if (!categories.includes(a.category)) throw new Error(`${a.id}: category must be one of ${categories.join(", ")}`);
-  for (const u of [a.officialSite, a.privacyUrl, a.termsUrl, a.store?.appStore, a.store?.googlePlay]) {
+  for (const u of [a.officialSite, a.privacyUrl, a.termsUrl, a.contactUrl, a.store?.appStore, a.store?.googlePlay]) {
     if (u && !/^https:\/\//.test(u)) throw new Error(`${a.id}: URLs must start with https:// (${u})`);
   }
   for (const f of [`${a.id}-512.webp`, `${a.id}-192.webp`, `${a.id}-192.png`]) {
@@ -220,7 +220,8 @@ for (const a of apps) {
   const help = [];
   if (a.officialSite) help.push(`<li><a href="${esc(a.officialSite)}">Official website</a></li>`);
   if (a.privacyUrl) help.push(`<li><a href="${esc(a.privacyUrl)}">Privacy policy</a></li>`);
-  if (a.termsUrl) help.push(`<li><a href="${esc(a.termsUrl)}">Terms of use</a></li>`);
+  if (a.termsUrl) help.push(`<li><a href="${esc(a.termsUrl)}">Terms and conditions</a></li>`);
+  if (a.contactUrl) help.push(`<li><a href="${esc(a.contactUrl)}">Contact us</a></li>`);
   const email = a.supportEmail || studio.supportEmail;
   help.push(`<li><a href="mailto:${esc(email)}?subject=${encodeURIComponent(a.name + " support")}">${esc(email)}</a></li>`);
   help.push(`<li><a href="${esc(studio.github)}">GenzLogic on GitHub</a></li>`);
