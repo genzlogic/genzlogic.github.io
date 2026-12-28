@@ -159,7 +159,7 @@ const statusChips = [chip("status", "all", "Any status", true), ...statuses.filt
 const orgLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": `${SITE}/#org`, name: studio.name, url: studio.url, logo: `${SITE}/assets/img/genzlogic-512.png`, email: studio.supportEmail, sameAs: [studio.github] },
+    { "@type": "Organization", "@id": `${SITE}/#org`, name: studio.name, url: studio.url, logo: `${SITE}/assets/img/genzlogic-512.png`, email: studio.supportEmail },
     { "@type": "WebSite", "@id": `${SITE}/#website`, url: studio.url, name: studio.name, publisher: { "@id": `${SITE}/#org` } },
     { "@type": "ItemList", name: "GenzLogic apps", itemListElement: sorted.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/apps/${a.id}/`, name: a.name })) }
   ]
@@ -174,8 +174,6 @@ write("index.html", fill(read("tools/templates/index.html"), {
   CATEGORY_CHIPS: categoryChips,
   STATUS_CHIPS: statusChips,
   SUPPORT_EMAIL: esc(studio.supportEmail),
-  GITHUB_URL: esc(studio.github),
-  GITHUB_HANDLE: esc(studio.github.replace(/^https:\/\/github.com\//, "")),
   HEADER: header(""),
   SPOTLIGHT: spotlight,
   ROADMAP: roadmap,
@@ -199,7 +197,7 @@ for (const a of apps) {
     notice = a.status === "Coming Soon"
       ? `<p class="notice">${esc(a.name)} is coming soon${a.platforms.length ? ` to ${esc(platformText(a))}` : ""}. The store link will be added here at launch.</p>`
       : a.status === "In Development"
-        ? `<p class="notice">${esc(a.name)} is in development and not in any app store yet. Follow <a href="${esc(studio.github)}">GenzLogic on GitHub</a> for updates.</p>`
+        ? `<p class="notice">${esc(a.name)} is in development and not in any app store yet.</p>`
         : "";
   }
 
@@ -224,7 +222,6 @@ for (const a of apps) {
   if (a.contactUrl) help.push(`<li><a href="${esc(a.contactUrl)}">Contact us</a></li>`);
   const email = a.supportEmail || studio.supportEmail;
   help.push(`<li><a href="mailto:${esc(email)}?subject=${encodeURIComponent(a.name + " support")}">${esc(email)}</a></li>`);
-  help.push(`<li><a href="${esc(studio.github)}">GenzLogic on GitHub</a></li>`);
 
   const related = apps.filter((b) => b.id !== a.id)
     .sort((x, y) => (y.category === a.category) - (x.category === a.category) || statusOrder(x.status) - statusOrder(y.status))
@@ -275,8 +272,7 @@ for (const a of apps) {
     RELATED: related,
     HEADER: header("../../"),
     JSONLD: ld(appLd),
-    SUPPORT_EMAIL: esc(studio.supportEmail),
-    GITHUB_URL: esc(studio.github)
+    SUPPORT_EMAIL: esc(studio.supportEmail)
   }));
 }
 

@@ -22,7 +22,6 @@
   var studio = {
     name: "GenzLogic",
     url: "https://genzlogic.github.io/",
-    github: "https://github.com/genzlogic",
     // Published as the contact address on the Bill Alarm and GenzCalc sites.
     supportEmail: "mobileappbucket@gmail.com"
   };
@@ -361,12 +360,13 @@
         { title: "Trophies", text: "Win 18 trophies in bronze, silver and gold." },
         { title: "Play offline", text: "Free to play, with optional video ads for rewards such as continuing a lost game." }
       ],
-      officialSite: "",
-      privacyUrl: "https://genzlogic.github.io/apps/block-puzzle/privacy/",
-      termsUrl: "https://genzlogic.github.io/apps/block-puzzle/terms/",
+      officialSite: "https://genzlogic.github.io/blockpuzzlewebsite/",
+      privacyUrl: "https://genzlogic.github.io/blockpuzzlewebsite/privacy.html",
+      termsUrl: "https://genzlogic.github.io/blockpuzzlewebsite/terms.html",
+      contactUrl: "https://genzlogic.github.io/blockpuzzlewebsite/contact.html",
       supportEmail: "mobileappbucket@gmail.com",
       store: { appStore: "", googlePlay: "" },
-      verified: "Features from appstore/listing.md, policy and terms from site/blockpuzzle in the Block Puzzle project (Dec 2026). App Store ID 6852829414 (bundle com.mobileappbucket.blockPuzzle) not live yet: when it is, set store.appStore to https://apps.apple.com/app/id6852829414 and status to Available."
+      verified: "Features from appstore/listing.md, links from the official website (Dec 2026). App Store ID 6852829414 (bundle com.mobileappbucket.blockPuzzle) not live yet: when it is, set store.appStore to https://apps.apple.com/app/id6852829414 and status to Available."
     },
     {
       id: "numblix",
