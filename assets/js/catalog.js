@@ -396,6 +396,32 @@
       verified: "Features from appstore/listing.md, links from the official website (Dec 2026). App Store ID 6852829414 (bundle com.mobileappbucket.blockPuzzle) not live yet: when it is, set store.appStore to https://apps.apple.com/app/id6852829414 and status to Available."
     },
     {
+      id: "cube-sort",
+      name: "Cube Sort",
+      aliases: ["CubeSort", "color sort", "colour sort", "blocks", "brain game", "sorting puzzle", "offline"],
+      category: "Games",
+      status: "Coming Soon",
+      platforms: ["iOS", "Android"],
+      tagline: "Sort the colours. Clear the board.",
+      summary: "A colour sorting puzzle with 300 levels, a daily challenge and 40 themes to collect.",
+      description: "Move the blocks between columns until every colour is together, and clear the board. It's easy to learn, and new twists such as ice, bombs and gates arrive one at a time.",
+      features: [
+        { title: "300 levels, 12 worlds", text: "Travel from Sunny Meadow to Cube Castle, with a boss every 25 levels." },
+        { title: "Daily challenge", text: "Play a new challenge every day, with small tasks, a lucky spin and gifts." },
+        { title: "40 themes", text: "Earn coins by playing and give your board a new look." },
+        { title: "Help when you're stuck", text: "Undo a move, ask for a hint, shuffle the board or add a column." },
+        { title: "Made for everyone", text: "Every colour has its own symbol, and you can turn timers off." },
+        { title: "Private and offline", text: "No account, no ads and no tracking. Your progress stays on your device." }
+      ],
+      officialSite: "https://genzlogic.github.io/cubesortwebsite/",
+      privacyUrl: "https://genzlogic.github.io/cubesortwebsite/privacy.html",
+      termsUrl: "https://genzlogic.github.io/cubesortwebsite/terms.html",
+      contactUrl: "https://genzlogic.github.io/cubesortwebsite/contact.html",
+      supportEmail: "mobileappbucket@gmail.com",
+      store: { appStore: "", googlePlay: "" },
+      verified: "Status, features and links from the official website (Dec 2026). Bundle com.mobileappbucket.cubesort not live yet: add the store links and set status to Available at launch."
+    },
+    {
       id: "numblix",
       name: "Numblix",
       aliases: ["number puzzle", "sliding puzzle", "15 puzzle"],
