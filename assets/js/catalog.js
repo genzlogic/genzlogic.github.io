@@ -322,8 +322,8 @@
       name: "GPS Alarm",
       aliases: ["GPS Alarm: Station Wake-Up", "location alarm", "station alarm", "train", "bus", "metro", "commute", "place reminder", "geofence", "tasks"],
       category: "Utilities",
-      status: "Coming Soon",
-      platforms: ["iOS", "Android"],
+      status: "Available",
+      platforms: ["iOS"],
       tagline: "Wake up before your stop.",
       summary: "A location alarm that rings before you reach your stop, and reminds you of tasks when you arrive at a place.",
       description: "Sleep on the train or bus, and GPS Alarm rings before you reach your stop. You can also save places such as your grocery store or office, and get a reminder of what to do when you arrive or leave.",
@@ -340,8 +340,34 @@
       termsUrl: "https://genzlogic.github.io/gpsAlarmWebsite/terms.html",
       contactUrl: "https://genzlogic.github.io/gpsAlarmWebsite/contact.html",
       supportEmail: "mobileappbucket@gmail.com",
+      store: { appStore: "https://apps.apple.com/us/app/gps-alarm-location-reminder/id6852520672", googlePlay: "" },
+      verified: "Features from store/listing.json and links from the official website (Dec 2026). App Store release confirmed 30 Dec 2026, bundle com.mobileappbucket.gpsalarm. Not on Google Play yet: when it is, add Android to platforms and the store link."
+    },
+    {
+      id: "gps-map-camera",
+      name: "GPS Map Camera",
+      aliases: ["timestamp camera", "geotag", "photo stamp", "location stamp", "site photos", "field report", "inspection", "survey"],
+      category: "Utilities",
+      status: "In Development",
+      platforms: ["iOS", "Android"],
+      tagline: "Every photo, with its time and place.",
+      summary: "A camera that stamps the date, time, GPS coordinates and address on your photos as you take them.",
+      description: "Point, shoot, and GPS Map Camera adds the date, time and place to your photo. Use it for site work, inspections, deliveries or travel, and find each photo again by project or on the map.",
+      features: [
+        { title: "Live stamp", text: "See the date, time, coordinates and address on screen before you take the photo." },
+        { title: "10 stamp designs", text: "Change the fields, formats, colours and position, or add your own text." },
+        { title: "Projects", text: "Group photos by job or site, number them automatically, and mark them Before, During or After." },
+        { title: "Photos on a map", text: "See where your photos were taken, and tap a place to open them." },
+        { title: "Works offline", text: "Take and stamp photos without internet. Addresses and the map need a connection." },
+        { title: "No account", text: "No sign-up and no cloud. Your photos stay on your device unless you share them." }
+      ],
+      officialSite: "https://genzlogic.github.io/gpsmapcamera/",
+      privacyUrl: "https://genzlogic.github.io/gpsmapcamera/privacy.html",
+      termsUrl: "https://genzlogic.github.io/gpsmapcamera/terms.html",
+      contactUrl: "https://genzlogic.github.io/gpsmapcamera/support.html",
+      supportEmail: "mobileappbucket@gmail.com",
       store: { appStore: "", googlePlay: "" },
-      verified: "Features from store/listing.json and links from the official website (Dec 2026). Bundle com.mobileappbucket.gpsalarm not live yet: add the store links and set status to Available at launch."
+      verified: "Features from AppStoreContent/listing in the TimestampGPSCamera project, links from the official website (Dec 2026). Bundle com.mobileappbucket.gpsmapcamera still in development (Dec 2026): add the store links and set status to Available at launch."
     },
     {
       id: "block-puzzle",
